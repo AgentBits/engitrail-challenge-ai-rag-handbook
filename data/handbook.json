@@ -1,0 +1,17 @@
+{
+  "company": "Larkspur Labs (made up for practice)",
+  "chunks": [
+    { "id": "annual-leave", "title": "Annual leave", "text": "Every employee gets 25 days of annual leave a year, plus public holidays. Up to five unused days carry over into the next year. Book leave in the people portal at least two weeks ahead for anything longer than three days." },
+    { "id": "sick-leave", "title": "Sick leave", "text": "If you are ill, tell your manager before 10:00 on the first day of sickness. You don't need a doctor's note for the first five days. After that, upload a note to the people portal. Sick days are paid in full for up to 20 days a year." },
+    { "id": "parental-leave", "title": "Parental leave", "text": "Parents get 26 weeks of parental leave on full pay, which can start up to four weeks before the due date. Tell the people team at least eight weeks before you want it to start." },
+    { "id": "expenses", "title": "Expenses", "text": "Claim work expenses in the finance portal within 30 days, with a photo of every receipt. Meals while travelling are covered up to 40 euros a day. Alcohol is never covered." },
+    { "id": "travel", "title": "Travel booking", "text": "Book trains and flights through the travel desk, not on your own card. Take the train when the journey is under five hours. Flights need your manager's approval before booking." },
+    { "id": "remote-work", "title": "Remote work", "text": "You can work from home up to three days a week. Core hours are 10:00 to 15:00, when you should be reachable. Working from another country needs approval from the people team first." },
+    { "id": "equipment", "title": "Laptops and equipment", "text": "You get a laptop on your first day and a home office budget of 300 euros. Report a lost or stolen laptop to the security team within one hour." },
+    { "id": "passwords", "title": "Passwords and security", "text": "Use the company password manager for every work account and turn on two-factor sign-in. Never share a password, not even with the help desk. Report phishing emails with the report button." },
+    { "id": "payroll", "title": "Payroll", "text": "Salaries are paid on the 25th of each month. If the 25th falls on a weekend, pay arrives on the Friday before. Payslips are in the people portal." },
+    { "id": "learning", "title": "Learning budget", "text": "Each employee has a learning budget of 1,000 euros a year for courses, books and conferences. Ask your manager before spending more than 200 euros at once." },
+    { "id": "on-call", "title": "On-call", "text": "Engineers join the on-call rota after three months. Each on-call week is paid an extra 400 euros, and you get a day off after any night callout." },
+    { "id": "conduct", "title": "Code of conduct", "text": "Treat everyone with respect. Harassment or discrimination of any kind is not tolerated. Raise concerns with your manager, the people team or the anonymous hotline." }
+  ]
+}

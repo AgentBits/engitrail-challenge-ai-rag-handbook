@@ -1,0 +1,23 @@
+{
+  "name": "engitrail-challenge-ai-rag-handbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail AI challenge: answer from the staff handbook with citations, or refuse.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "fake-model": "node test/support/start-fake-model.ts",
+    "ask": "node src/ask.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}
